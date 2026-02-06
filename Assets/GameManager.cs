@@ -11,8 +11,8 @@ public class GameManager : MonoBehaviour
     public GameObject gameOverText;
     public GameObject restartButton;
     public float speedMultiplier = 1f;
-    public float difficultyRate = 0.5f; // how fast it ramps
-    public float maxMultiplier = 3f;    // stop at 3x
+    public float difficultyRate = 0.5f; 
+    public float maxMultiplier = 3f;    
 
 
     void Awake()
